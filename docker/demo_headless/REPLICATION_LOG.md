@@ -149,6 +149,8 @@ Failed starts are in bold. "Came back" is within 0.059 m and 0.579 deg of the C1
 - *The cost*: our own NID code gives the same values as the program. On the straight path from the four failed BFGS results to the solution, the cost is nearly flat (4.80 to 4.81) for more than half of the way. It rises by 0.002 to 0.005 first for seeds 5, 7 and 8, and goes down slowly for seed 4. It falls to 4.745 only near the solution. So the optimizer stops on a flat part with small local minima.
 - *Recognising them*: with BFGS, the final cost is 4.744 to 4.745 for the six good runs, and 4.800 to 4.804 for the four others.
 
+**Final test**, from a fresh clone of this branch with a new build: the demo ends with `PASS` (same numbers, `calibrate` 118 s), and `run_starts.sh nid_bfgs 3 8` gives the values of the table again (seed 3 came back, seed 8 did not). `get_data.sh` was tested with the complete archive already in place (checksum and extraction), the download itself was made with the same command by hand.
+
 **Corrections to the log above**
 
 - [1] The paper uses 0.5 m and 1.0 deg to decide if an *automatic initial guess* was successful. It does not say that the refinement converges from every start within these limits. The perturbed starts are our own test, not a claim of the paper.
